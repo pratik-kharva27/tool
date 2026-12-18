@@ -1,0 +1,1182 @@
+[
+  {
+    "name": "migration",
+    "ok": true
+  },
+  {
+    "name": "migration applied once",
+    "ok": true
+  },
+  {
+    "name": "seed idempotent",
+    "ok": true
+  },
+  {
+    "name": "health",
+    "ok": true
+  },
+  {
+    "name": "desktop origin accepted for login",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "registered password stored as valid bcrypt hash",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "refresh returned access and refresh tokens",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "mail verification saved",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "plan request pending",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "plan request withdrawn",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "organization lists member",
+    "ok": true
+  },
+  {
+    "name": "PATCH API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "role update and audit",
+    "ok": true
+  },
+  {
+    "name": "PATCH API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "three concurrent empty library reads",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "PATCH API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "favorite saved",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "computer removed",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "channel visible and private chat excluded",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "group message visible to third member",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "channel message visible to colleague",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "mention badge before opening",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "recipient attachment bytes",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "read clears mention",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "reaction like",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "reaction heart",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "reaction removed",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "sender sees numeric receipt",
+    "ok": true
+  },
+  {
+    "name": "sender sees reply",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "PATCH API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "folder contains uploaded file",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "uploaded file listed",
+    "ok": true
+  },
+  {
+    "name": "storage byte count",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "download contents",
+    "ok": true
+  },
+  {
+    "name": "download integrity matches original and upload checksum",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "owner sees reader",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "recipient sees shared folder",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "recipient sees current file",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "shared bytes match",
+    "ok": true
+  },
+  {
+    "name": "PATCH API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "PATCH API check",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "public link downloads exact bytes",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "revoked public link unavailable",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "expired public link unavailable",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "replacement revokes public links",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "replacement bytes",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "usage includes older version",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "one archived version",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "version restore byte equality",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "replacement retained after restore",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "session generates a six-character code",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "access code joins intended session",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "support partner receives message",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "upcoming date round trip",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "socket admitted",
+    "ok": true
+  },
+  {
+    "name": "socket rejoined after transport loss",
+    "ok": true
+  },
+  {
+    "name": "explicit socket leave persisted",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "rejoin clears departure",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "host library includes uploaded recording",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "binned recording leaves library",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "webinar guest settings",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "breakout invitation listed",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "breakout has main room return code",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "signed out redirects",
+    "ok": true
+  },
+  {
+    "name": "registration form",
+    "ok": true
+  },
+  {
+    "name": "DOM login",
+    "ok": true
+  },
+  {
+    "name": "organization panel renders",
+    "ok": true
+  },
+  {
+    "name": "conversation list renders",
+    "ok": true
+  },
+  {
+    "name": "private history renders",
+    "ok": true
+  },
+  {
+    "name": "sender read receipt visible",
+    "ok": true
+  },
+  {
+    "name": "mention and attachment visible",
+    "ok": true
+  },
+  {
+    "name": "team chat send through UI",
+    "ok": true
+  },
+  {
+    "name": "UI /files",
+    "ok": true
+  },
+  {
+    "name": "folder picker shows saved folder",
+    "ok": true
+  },
+  {
+    "name": "file search hides nonmatches",
+    "ok": true
+  },
+  {
+    "name": "case insensitive file search finds match",
+    "ok": true
+  },
+  {
+    "name": "simulated file drop lists uploaded file",
+    "ok": true
+  },
+  {
+    "name": "version history UI",
+    "ok": true
+  },
+  {
+    "name": "generated download URL shown",
+    "ok": true
+  },
+  {
+    "name": "shared folders UI",
+    "ok": true
+  },
+  {
+    "name": "preview shows text",
+    "ok": true
+  },
+  {
+    "name": "UI /remote/new",
+    "ok": true
+  },
+  {
+    "name": "support dashboard visible",
+    "ok": true
+  },
+  {
+    "name": "save computer via UI",
+    "ok": true
+  },
+  {
+    "name": "favorite via UI",
+    "ok": true
+  },
+  {
+    "name": "UI /meeting/new",
+    "ok": true
+  },
+  {
+    "name": "missing start time explained",
+    "ok": true
+  },
+  {
+    "name": "scheduled through UI",
+    "ok": true
+  },
+  {
+    "name": "invite URL uses same meeting code",
+    "ok": true
+  },
+  {
+    "name": "calendar download requested",
+    "ok": true
+  },
+  {
+    "name": "meeting opens",
+    "ok": true
+  },
+  {
+    "name": "guest login",
+    "ok": true
+  },
+  {
+    "name": "waiting room before media capture",
+    "ok": true
+  },
+  {
+    "name": "host sees pending guest",
+    "ok": true
+  },
+  {
+    "name": "decline ends request without capture",
+    "ok": true
+  },
+  {
+    "name": "guest can request again",
+    "ok": true
+  },
+  {
+    "name": "guest joined",
+    "ok": true
+  },
+  {
+    "name": "guest sees two participants including host",
+    "ok": true
+  },
+  {
+    "name": "admitted user requests media once",
+    "ok": true
+  },
+  {
+    "name": "concurrent draft preserved",
+    "ok": true
+  },
+  {
+    "name": "guest can reload saved notes",
+    "ok": true
+  },
+  {
+    "name": "quiz announced",
+    "ok": true
+  },
+  {
+    "name": "answer hidden before close",
+    "ok": true
+  },
+  {
+    "name": "guest vote confirmed",
+    "ok": true
+  },
+  {
+    "name": "second vote disabled",
+    "ok": true
+  },
+  {
+    "name": "quiz result delivered",
+    "ok": true
+  },
+  {
+    "name": "guest sees raised hand",
+    "ok": true
+  },
+  {
+    "name": "guest sees lowered hand",
+    "ok": true
+  },
+  {
+    "name": "guest receives applause",
+    "ok": true
+  },
+  {
+    "name": "mute disables audio",
+    "ok": true
+  },
+  {
+    "name": "unmute restores audio",
+    "ok": true
+  },
+  {
+    "name": "device blur requested",
+    "ok": true
+  },
+  {
+    "name": "device blur disabled",
+    "ok": true
+  },
+  {
+    "name": "camera toggle off",
+    "ok": true
+  },
+  {
+    "name": "camera toggle on",
+    "ok": true
+  },
+  {
+    "name": "chat panel",
+    "ok": true
+  },
+  {
+    "name": "chat message echoed",
+    "ok": true
+  },
+  {
+    "name": "guest received message",
+    "ok": true
+  },
+  {
+    "name": "chat search filters",
+    "ok": true
+  },
+  {
+    "name": "guest receives message edit",
+    "ok": true
+  },
+  {
+    "name": "history after reload",
+    "ok": true
+  },
+  {
+    "name": "guest receives simulated caption",
+    "ok": true
+  },
+  {
+    "name": "transcript export requested",
+    "ok": true
+  },
+  {
+    "name": "simulated summary rendered",
+    "ok": true
+  },
+  {
+    "name": "caption capture stopped",
+    "ok": true
+  },
+  {
+    "name": "record button creates recording entry",
+    "ok": true
+  },
+  {
+    "name": "guest sees recording notice",
+    "ok": true
+  },
+  {
+    "name": "recording saved to server through UI",
+    "ok": true
+  },
+  {
+    "name": "recording download requested",
+    "ok": true
+  },
+  {
+    "name": "recording finalized",
+    "ok": true
+  },
+  {
+    "name": "whiteboard canvas",
+    "ok": true
+  },
+  {
+    "name": "leave returns dashboard",
+    "ok": true
+  },
+  {
+    "name": "playback library entry renders",
+    "ok": true
+  },
+  {
+    "name": "playback control loads fixture",
+    "ok": true
+  },
+  {
+    "name": "leave updates database",
+    "ok": true
+  },
+  {
+    "name": "protected room prompts for password",
+    "ok": true
+  },
+  {
+    "name": "meeting password prompt preserves login",
+    "ok": true
+  },
+  {
+    "name": "incorrect password allows retry",
+    "ok": true
+  },
+  {
+    "name": "protected meeting opens after retry",
+    "ok": true
+  },
+  {
+    "name": "dashboard after protected meeting",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "drop persisted exact contents",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "notes and single vote persisted",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "CSV contains two departures",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "deleted file absent",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "trashed link unavailable",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "recycle bin contains deleted file",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "restoring file keeps old link revoked",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "restored bytes match",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "removing folder preserves file",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "permanent deletion frees space",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "interruption retains resume key",
+    "ok": true
+  },
+  {
+    "name": "wrong chunk length rejected",
+    "ok": true
+  },
+  {
+    "name": "duplicate chunk accepted once",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "resume sends only remaining part",
+    "ok": true
+  },
+  {
+    "name": "resumed download byte equality",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "DELETE API check",
+    "ok": true
+  },
+  {
+    "name": "GET API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "meeting persisted ended",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  },
+  {
+    "name": "reset login succeeds",
+    "ok": true
+  },
+  {
+    "name": "test gateway signs in assigned member",
+    "ok": true
+  },
+  {
+    "name": "POST API check",
+    "ok": true
+  }
+]

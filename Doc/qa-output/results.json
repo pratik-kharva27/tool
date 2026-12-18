@@ -1,0 +1,1433 @@
+[
+  {
+    "name": "migration",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "migration applied once",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "seed idempotent",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "health",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "desktop origin accepted for login",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST auth/register",
+    "ok": true,
+    "detail": "400 All fields are required"
+  },
+  {
+    "name": "POST auth/register",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "POST auth/register",
+    "ok": true,
+    "detail": "409 Email already registered"
+  },
+  {
+    "name": "POST auth/register",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "registered password stored as valid bcrypt hash",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST auth/login",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST auth/refresh",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "refresh returned access and refresh tokens",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST account/verify/request",
+    "ok": true,
+    "detail": "202 "
+  },
+  {
+    "name": "POST account/verify/confirm",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET account/status",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "mail verification saved",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST account/verify/confirm",
+    "ok": true,
+    "detail": "400 Invalid or expired code. Request a new code."
+  },
+  {
+    "name": "POST organization/plan",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET organization",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "plan request pending",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST organization/plan",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET organization",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "plan request withdrawn",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET organization",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "organization lists member",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "PATCH organization/members/58b1e77d-a362-4364-8b9f-57f934253dff",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET organization",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "role update and audit",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "PATCH organization/members/58b1e77d-a362-4364-8b9f-57f934253dff",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "POST sessions/book",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "POST sessions/book",
+    "ok": true,
+    "detail": "409 That name is already saved."
+  },
+  {
+    "name": "PATCH sessions/book/f32800b4-9194-4634-85da-8c47ce136477",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET sessions/book",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "favorite saved",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "DELETE sessions/book/f32800b4-9194-4634-85da-8c47ce136477",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET sessions/book",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "computer removed",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST files/upload",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "POST auth/register",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "POST conversations",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "POST conversations/4b670440-e4b2-4998-8070-975017265fba",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "POST conversations",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "POST conversations",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "POST conversations/0aba97b0-547b-4d47-bab2-cfdf2a71e575",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "GET conversations",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "channel visible and private chat excluded",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET conversations/4b670440-e4b2-4998-8070-975017265fba",
+    "ok": true,
+    "detail": "404 "
+  },
+  {
+    "name": "GET conversations/0aba97b0-547b-4d47-bab2-cfdf2a71e575",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "group message visible to third member",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST conversations/738edd25-a7db-423d-bbc7-0fd3b7113d5c",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "GET conversations/738edd25-a7db-423d-bbc7-0fd3b7113d5c",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "channel message visible to colleague",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET conversations",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "mention badge before opening",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET conversations/4b670440-e4b2-4998-8070-975017265fba/1/file",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "recipient attachment bytes",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST conversations/4b670440-e4b2-4998-8070-975017265fba/1/read",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET conversations",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "read clears mention",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST conversations/4b670440-e4b2-4998-8070-975017265fba/1/react",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET conversations/4b670440-e4b2-4998-8070-975017265fba",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "reaction like",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST conversations/4b670440-e4b2-4998-8070-975017265fba/1/react",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET conversations/4b670440-e4b2-4998-8070-975017265fba",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "reaction heart",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST conversations/4b670440-e4b2-4998-8070-975017265fba/1/react",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET conversations/4b670440-e4b2-4998-8070-975017265fba",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "reaction removed",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST conversations/4b670440-e4b2-4998-8070-975017265fba",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "GET conversations/4b670440-e4b2-4998-8070-975017265fba",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "sender sees numeric receipt",
+    "ok": true,
+    "detail": [
+      1,
+      0
+    ]
+  },
+  {
+    "name": "sender sees reply",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST files/folders",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "PATCH files/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f/folder",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET files?folder=c066c12d-7c0a-479b-bb2e-1b16ecb28edf",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "folder contains uploaded file",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET files",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "uploaded file listed",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "storage byte count",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET files/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f/download",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "download contents",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "download integrity matches original and upload checksum",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST files/library/folders/c066c12d-7c0a-479b-bb2e-1b16ecb28edf/readers",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET files/library/folders/c066c12d-7c0a-479b-bb2e-1b16ecb28edf/readers",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "owner sees reader",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET files/library/shared",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "recipient sees shared folder",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET files/library/shared/c066c12d-7c0a-479b-bb2e-1b16ecb28edf",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "recipient sees current file",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET files/library/shared/c066c12d-7c0a-479b-bb2e-1b16ecb28edf/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "shared bytes match",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "PATCH files/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f/folder",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET files/library/shared/c066c12d-7c0a-479b-bb2e-1b16ecb28edf/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f",
+    "ok": true,
+    "detail": "404 This item is no longer available."
+  },
+  {
+    "name": "PATCH files/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f/folder",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "DELETE files/library/folders/c066c12d-7c0a-479b-bb2e-1b16ecb28edf/readers/58b1e77d-a362-4364-8b9f-57f934253dff",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET files/library/shared/c066c12d-7c0a-479b-bb2e-1b16ecb28edf",
+    "ok": true,
+    "detail": "404 This item is no longer available."
+  },
+  {
+    "name": "GET files/library/shared/c066c12d-7c0a-479b-bb2e-1b16ecb28edf/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f",
+    "ok": true,
+    "detail": "404 This item is no longer available."
+  },
+  {
+    "name": "POST files/library/manage/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f/links",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "public link downloads exact bytes",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "DELETE files/library/manage/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f/links/f0d1c50b-d689-499e-bb9f-32114c249dde",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "revoked public link unavailable",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST files/library/manage/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f/links",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "expired public link unavailable",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST files/library/manage/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f/links",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "POST files/library/manage/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f/versions",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "replacement revokes public links",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET files/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f/download",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "replacement bytes",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET files",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "usage includes older version",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET files/library/manage/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "one archived version",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST files/library/manage/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f/versions/1",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET files/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f/download",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "version restore byte equality",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET files/library/manage/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "replacement retained after restore",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST files/library/manage/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f/links",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "POST sessions",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "session generates a six-character code",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET sessions",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "GET sessions/ab7b35e7-3c95-4519-9597-d6fa7b005f42",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST sessions/join",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "access code joins intended session",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST sessions/ab7b35e7-3c95-4519-9597-d6fa7b005f42/messages",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "support partner receives message",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST sessions/ab7b35e7-3c95-4519-9597-d6fa7b005f42/end",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST sessions/ab7b35e7-3c95-4519-9597-d6fa7b005f42/messages",
+    "ok": true,
+    "detail": "409 Both people must be in an active support session."
+  },
+  {
+    "name": "POST meetings",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "POST meetings",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "GET meetings",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST meetings",
+    "ok": true,
+    "detail": "400 Choose a future date and time."
+  },
+  {
+    "name": "POST meetings",
+    "ok": true,
+    "detail": "400 Choose a duration between 1 minute and 24 hours."
+  },
+  {
+    "name": "POST meetings",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "GET meetings?upcoming=true",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "upcoming date round trip",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST meetings/join",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "GET meetings/1fe073ef-ef02-47e9-b159-9296d90d416a",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "socket admitted",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "socket rejoined after transport loss",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "explicit socket leave persisted",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST meetings/join",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "rejoin clears departure",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST meetings/1fe073ef-ef02-47e9-b159-9296d90d416a/recording",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST meetings/1fe073ef-ef02-47e9-b159-9296d90d416a/recording",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST files/upload",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "GET meetings/library/recordings",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "host library includes uploaded recording",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "DELETE files/b24285e0-0869-430d-a67d-26e8a52c247e",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "GET meetings/library/recordings",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "binned recording leaves library",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "DELETE files/b24285e0-0869-430d-a67d-26e8a52c247e?permanent=true",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST meetings",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "POST meetings/join",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "webinar guest settings",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST meetings/join",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST meetings/1fe073ef-ef02-47e9-b159-9296d90d416a/breakouts",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "GET meetings/1fe073ef-ef02-47e9-b159-9296d90d416a/breakouts",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "breakout invitation listed",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST meetings/join",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "breakout has main room return code",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST meetings/1309726d-bdcc-48e9-94f6-a35ba21e1cae/end",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST meetings/49ca7d2c-ea26-4fba-b770-070cff25369b/end",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "signed out redirects",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "registration form",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "DOM login",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "organization panel renders",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "conversation list renders",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "private history renders",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "sender read receipt visible",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mention and attachment visible",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "team chat send through UI",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "UI /files",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "folder picker shows saved folder",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "file search hides nonmatches",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "case insensitive file search finds match",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "version history UI",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "generated download URL shown",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "shared folders UI",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "preview shows text",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "UI /remote/new",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "support dashboard visible",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "save computer via UI",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "favorite via UI",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "UI /meeting/new",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "missing start time explained",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "scheduled through UI",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "invite URL uses same meeting code",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "calendar download requested",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "meeting opens",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "guest login",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "waiting room before media capture",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "host sees pending guest",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "decline ends request without capture",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "guest can request again",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "guest joined",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "guest sees two participants including host",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "admitted user requests media once",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "concurrent draft preserved",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "guest can reload saved notes",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "quiz announced",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "answer hidden before close",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "guest vote confirmed",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "second vote disabled",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "quiz result delivered",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "guest sees raised hand",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "guest sees lowered hand",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "guest receives applause",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mute disables audio",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "unmute restores audio",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "device blur requested",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "device blur disabled",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "camera toggle off",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "camera toggle on",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "chat panel",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "chat message echoed",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "guest received message",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "chat search filters",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "guest receives message edit",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "history after reload",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "guest receives simulated caption",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "transcript export requested",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "simulated summary rendered",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "caption capture stopped",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "record button creates recording entry",
+    "ok": true,
+    "detail": true
+  },
+  {
+    "name": "guest sees recording notice",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "recording saved to server through UI",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "recording download requested",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "recording finalized",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "whiteboard canvas",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "leave returns dashboard",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "playback library entry renders",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "playback control loads fixture",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "leave updates database",
+    "ok": true,
+    "detail": [
+      "left",
+      "left"
+    ]
+  },
+  {
+    "name": "protected room prompts for password",
+    "ok": true,
+    "detail": "/meeting/join"
+  },
+  {
+    "name": "meeting password prompt preserves login",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "incorrect password allows retry",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "protected meeting opens after retry",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "dashboard after protected meeting",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET meetings/library/recordings",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "DELETE files/3c1efa8b-861c-4710-979c-fff144592b88",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "DELETE files/3c1efa8b-861c-4710-979c-fff144592b88?permanent=true",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "notes and single vote persisted",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET meetings/09259473-85b8-493a-9b7a-4f58f7b49050/attendance",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "CSV contains two departures",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "DELETE files/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "GET files",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "deleted file absent",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET conversations/4b670440-e4b2-4998-8070-975017265fba/1/file",
+    "ok": true,
+    "detail": "404 "
+  },
+  {
+    "name": "trashed link unavailable",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET files?bin=true",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "recycle bin contains deleted file",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST files/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f/restore",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "restoring file keeps old link revoked",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET files/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f/download",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "restored bytes match",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "DELETE files/folders/c066c12d-7c0a-479b-bb2e-1b16ecb28edf",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET files",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "removing folder preserves file",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "DELETE files/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "DELETE files/4b3e2a72-c7d7-4fb6-8b19-e08d6ba2b85f?permanent=true",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "GET files",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "permanent deletion frees space",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST files/upload/start",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "interruption retains resume key",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "wrong chunk length rejected",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "duplicate chunk accepted once",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET files/upload/a1fbea75-1654-47ea-be3d-337cc72588f4/progress",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "resume sends only remaining part",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "resumed download byte equality",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "DELETE files/83e2289c-a7ef-4e41-b919-1eed0d5dbde7",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "DELETE files/83e2289c-a7ef-4e41-b919-1eed0d5dbde7?permanent=true",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST files/upload/start",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "DELETE files/upload/8b0871d6-5b80-4cd0-a221-68616cb306ae",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "GET files/upload/8b0871d6-5b80-4cd0-a221-68616cb306ae/progress",
+    "ok": true,
+    "detail": "404 Upload not found"
+  },
+  {
+    "name": "POST meetings/09259473-85b8-493a-9b7a-4f58f7b49050/end",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "meeting persisted ended",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST account/reset/request",
+    "ok": true,
+    "detail": "202 "
+  },
+  {
+    "name": "POST account/reset/confirm",
+    "ok": true,
+    "detail": "204 "
+  },
+  {
+    "name": "POST account/reset/confirm",
+    "ok": true,
+    "detail": "400 Invalid or expired code. Request a new code."
+  },
+  {
+    "name": "POST auth/login",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "reset login succeeds",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "test gateway signs in assigned member",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST auth/logout",
+    "ok": true,
+    "detail": "200 "
+  }
+]

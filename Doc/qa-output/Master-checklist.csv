@@ -1,0 +1,116 @@
+﻿ID,Area,Checklist item,Originally reported,Current status,Evidence and remaining limitations
+A01,A Remote desktop and support,Remote connection interface,Available / tested,Local check,Support page opened in compiled UI
+A02,A Remote desktop and support,Session access code,Available / tested,Local check,Second account joined the correct session by generated code. No desktop control test.
+A03,A Remote desktop and support,Session creation API,Available / tested,Local check,POST sessions
+A04,A Remote desktop and support,Session history,Available / tested,Local check,List API and personal history view
+A05,A Remote desktop and support,Session termination API,Available / tested,Local check,End endpoint
+A06,A Remote desktop and support,Live remote screen,Partial,Partial,"Canvas and signaling exist, no complete host stream demonstrated"
+A07,A Remote desktop and support,Keyboard and mouse control,Partial,Partial,"Input events only, no confirmed host operation"
+A08,A Remote desktop and support,Remote support chat,Partial,Local check,Active partner received temporary message via Socket.IO. Post-end send rejected
+A09,A Remote desktop and support,Clipboard integration,Partial,Partial,"Socket event exists, toolbar action empty"
+A10,A Remote desktop and support,Multiple monitors,Partial,Partial,"Capture components exist, monitor selector empty"
+A11,A Remote desktop and support,Connection quality,Partial,Partial,"Selector emits events, adaptive delivery incomplete"
+A12,A Remote desktop and support,Remote computer audio,Missing,Partial,"Opt-in computer audio in an attended meeting replaces mic, no desktop session audio"
+A13,A Remote desktop and support,Device address book,Missing,Local check,"Personal computer labels only, no pairing"
+A14,A Remote desktop and support,Favourite computers,Missing,Local check,Save and favorite tested
+A15,A Remote desktop and support,Technician dashboard,Missing,Partial,"Personal history only, no fleet view"
+A16,A Remote desktop and support,Mobile-to-PC operation,Missing,Partial,View-only meeting with admission. No input control or physical mobile verification
+A17,A Remote desktop and support,Unattended access,Missing,Missing,No unattended control implemented
+A18,A Remote desktop and support,Verified low latency,Pending,Pending gate,No device latency measurements
+B01,B Video meetings,Create meeting,Available / tested,Local check,Creation API and UI
+B02,B Video meetings,Join meeting,Available / tested,Local check,Host and guest
+B03,B Video meetings,Meeting code,Available / tested,Local check,Code used to join
+B04,B Video meetings,Password protection,Available / tested,Local check,Protected room prompt
+B05,B Video meetings,Incorrect password retry,Available / tested,Local check,Correct retry succeeds
+B06,B Video meetings,Invite link,Available / tested,Local check,Copied URL matched origin and meeting code using simulated clipboard. External opening untested.
+B07,B Video meetings,Multiple participants,Available / tested,Local check,Two accounts only
+B08,B Video meetings,Participant list,Available / tested,Local check,Guest saw both participants and the host name in the People panel.
+B09,B Video meetings,Leave meeting,Available / tested,Local check,Both departures persisted
+B10,B Video meetings,End meeting API,Available / tested,Local check,Ended state persisted
+B11,B Video meetings,Automatic reconnection,Partial,Partial,"Signaling tested, media recovery outstanding"
+B12,B Video meetings,Audio calls,Partial,Unverified,Media simulated
+B13,B Video meetings,Video calls,Partial,Unverified,Media simulated
+B14,B Video meetings,Mute and unmute,Partial,Unverified,Simulated track only
+B15,B Video meetings,Camera on and off,Partial,Unverified,Simulated track only
+B16,B Video meetings,Screen sharing,Partial,Unverified,"Display capture code, physical screen untested"
+B17,B Video meetings,Meeting recording,Partial,Partial,"Local tab capture excludes microphone, download simulated"
+B18,B Video meetings,Scheduling,Partial,Local check,Upcoming meeting and validation
+B19,B Video meetings,Whiteboard,Partial,Partial,"Canvas visible, shared drawing unverified"
+B20,B Video meetings,Waiting room,Missing,Local check,"Decline, retry, admit and simulated capture timing"
+B21,B Video meetings,Raise hand,Missing,Local check,Raise and lower across two users
+B22,B Video meetings,Emoji reactions,Missing,Local check,Meeting applause delivered
+B23,B Video meetings,Live captions,Missing,Unverified,Opt-in speech input and real socket delivery with simulated recognition. Real speech pending
+B24,B Video meetings,Virtual background,Missing,Partial,Green screen compositing only. Requires solid green backdrop
+B25,B Video meetings,Background blur,Missing,Unverified,"Optional native camera constraint, simulated enable and disable"
+B26,B Video meetings,Breakout rooms,Missing,Partial,Invitation and entry tested. Media isolation pending. A member host lacks permission to close the room.
+B27,B Video meetings,Polls and quizzes,Missing,Local check,Shared voting flow tested with quiz
+B28,B Video meetings,Webinar mode,Missing,Partial,Audience settings and receive-only code. Presenter promotion and capacity pending
+B29,B Video meetings,Calendar integration,Missing,Partial,ICS export only
+B30,B Video meetings,Meeting reminders,Missing,Partial,ICS alarm only
+B31,B Video meetings,AI meeting summary,Missing,Unverified,Browser Summarizer interface exercised with a simulated model. Output quality unverified
+B32,B Video meetings,Meeting transcription,Missing,Local check,Simulated speech exported as timestamped text. Search and WebVTT unit tests passed. Real accuracy untested.
+B33,B Video meetings,Recording playback library,Missing,Unverified,Fixture loaded into player. Real decoding and seeking pending. Member role lacks Move to bin permission.
+B34,B Video meetings,Cloud recording,Missing,Partial,Opt-in upload after recording to existing Files server. No independent cloud capture
+B35,B Video meetings,Attendance report export,Missing,Local check,CSV includes two departures
+C01,C Chat and collaboration,Real-time meeting chat,Available / tested,Local check,Socket delivery
+C02,C Chat and collaboration,Send and receive,Available / tested,Local check,Echo and guest receipt
+C03,C Chat and collaboration,Multi-user messaging,Available / tested,Local check,Two people within meeting
+C04,C Chat and collaboration,Whiteboard drawing interface,Available / tested,Local check,Canvas rendered only
+C05,C Chat and collaboration,Whiteboard synchronization,Partial,Unverified,"Draw and clear events wired, rendering across clients untested"
+C06,C Chat and collaboration,Persistent chat history,Missing,Local check,"Opt-in, latest 100 reload"
+C07,C Chat and collaboration,Private messaging,Missing,Local check,"Private history and UI reply, third member excluded"
+C08,C Chat and collaboration,Group chat outside meetings,Missing,Local check,"Named group with three members, third received message"
+C09,C Chat and collaboration,Team channels,Missing,Local check,"Organization channel visible to colleague, message delivered"
+C10,C Chat and collaboration,Message reactions,Missing,Local check,"Like, replace with heart, remove in team chat"
+C11,C Chat and collaboration,Message editing,Missing,Local check,Saved edit reached guest
+C12,C Chat and collaboration,Chat attachments,Missing,Local check,"Owned file attached, recipient bytes compared"
+C13,C Chat and collaboration,Message search,Missing,Partial,Current loaded messages only
+C14,C Chat and collaboration,Read receipts,Missing,Local check,Open-thread position visible to sender
+C15,C Chat and collaboration,User mentions,Missing,Local check,"Recipient badge, rendered mention and read clearing"
+C16,C Chat and collaboration,Collaborative document editing,Missing,Partial,"Shared plain text notes with revision conflicts, no simultaneous document editor"
+D01,D File sharing and storage,Upload files,Available / tested,Local check,Multipart API
+D02,D File sharing and storage,Download files,Available / tested,Local check,Bytes retrieved
+D03,D File sharing and storage,Delete files,Available / tested,Local check,Soft and permanent
+D04,D File sharing and storage,File list,Available / tested,Local check,List contains upload
+D05,D File sharing and storage,Download integrity verification,Available / tested,Local check,SHA-256 of downloaded bytes matched the original and upload checksum. Resumed transfer also matched byte for byte.
+D06,D File sharing and storage,File search,Available / tested,Local check,UI hid nonmatching files and matched a filename regardless of case. Limited to loaded files.
+D07,D File sharing and storage,Upload progress,Available / tested,Unverified,"Progress callbacks, display unverified"
+D08,D File sharing and storage,Drag-and-drop upload,Available / tested,Unverified,"Drop handler, native drag untested"
+D09,D File sharing and storage,Large-file chunking,Partial,Local check,8 MiB plus 17 bytes
+D10,D File sharing and storage,Resume interrupted uploads,Partial,Local check,"Helper and API, in-memory storage, no browser restart"
+D11,D File sharing and storage,Direct PC-to-PC transfer,Partial,Partial,"Progress service and empty Files toolbar action, no peer delivery"
+D12,D File sharing and storage,Folder management,Missing,Local check,Flat private folders only
+D13,D File sharing and storage,Shared folders,Missing,Local check,"Read-only organization sharing, move and revoke"
+D14,D File sharing and storage,File preview,Missing,Partial,Text and JSON up to 256 KiB
+D15,D File sharing and storage,File version history,Missing,Local check,Same-name replacement and restore with byte comparison
+D16,D File sharing and storage,Expiring sharing links,Missing,Local check,"Public download, simulated expiry, manual revocation and recycle checks"
+D17,D File sharing and storage,Recycle bin,Missing,Local check,Restore and purge
+D18,D File sharing and storage,Storage usage dashboard,Missing,Local check,Count and bytes
+E01,E Security and administration,Registration,Available / tested,Local check,API and duplicate check
+E02,E Security and administration,Login,Available / tested,Local check,Two accounts
+E03,E Security and administration,Logout,Available / tested,Local check,API response
+E04,E Security and administration,Password hashing,Available / tested,Local check,A test registration stored a bcrypt hash matching the synthetic password. No independent assessment.
+E05,E Security and administration,JWT authentication,Available / tested,Local check,Authenticated API calls
+E06,E Security and administration,Protected pages,Available / tested,Local check,Signed-out redirect
+E07,E Security and administration,Meeting passwords,Available / tested,Local check,Also counted in B as requested
+E08,E Security and administration,Role permission definitions,Available / tested,Unverified,"RBAC middleware present, full matrix untested"
+E09,E Security and administration,MFA,Verification pending,Partial,"Backend setup and verification, incomplete enrollment UI"
+E10,E Security and administration,Token refresh,Verification pending,Local check,API response only
+E11,E Security and administration,Organization management,Partial,Partial,Existing members only
+E12,E Security and administration,Device management,Partial,Partial,Database foundation only
+E13,E Security and administration,Audit logs,Partial,Partial,Recent sign-ins and role changes only
+E14,E Security and administration,User administration dashboard,Missing,Partial,"Organization roster, incomplete lifecycle controls"
+E15,E Security and administration,Role management interface,Missing,Local check,"Viewer, member and manager changes with audit"
+E16,E Security and administration,Password recovery,Missing,Local check,"Local mail relay, single-use code and new login. External delivery pending"
+E17,E Security and administration,Email verification,Missing,Local check,Test mailbox and confirmed status. No mandatory verification policy
+E18,E Security and administration,Enterprise single sign-on,Missing,Partial,Assigned account sign-in via simulated company gateway. Live provider setup and sign-out pending
+E19,E Security and administration,Subscription management interface,Missing,Partial,Manual plan and cancellation requests with withdrawal. No billing fulfillment
+E20,E Security and administration,Independent production security assessment,Pending,Pending gate,No independent report
+F01,F Platform support,Web application,Available / tested,Local check,Compiled React app exercised in jsdom
+F02,F Platform support,Windows renderer,Available / tested,Local check,"Rebuilt for a placeholder origin. Desktop asset and sign-in smoke checks passed, installer untested."
+F03,F Platform support,Windows EXE installer,Partial,Partial,"Configuration only, no verified installation"
+F04,F Platform support,macOS application,Partial,Partial,Build targets only
+F05,F Platform support,Linux application,Partial,Partial,Build targets only
+F06,F Platform support,Mobile browser compatibility,Pending,Pending gate,No physical browser matrix
+F07,F Platform support,Self-hosted deployment,Partial,Partial,Compose configuration only
+F08,F Platform support,Live production deployment,Pending,Pending gate,No live deployment verified

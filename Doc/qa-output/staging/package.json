@@ -1,0 +1,6 @@
+{
+  "name": "remoteconnect-staging-checks",
+  "private": true,
+  "scripts": { "test": "playwright test meeting.spec.cjs --workers=1" },
+  "devDependencies": { "@playwright/test": "^1.56.0" }
+}

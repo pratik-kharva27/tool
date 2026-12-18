@@ -1,0 +1,260 @@
+[
+  {
+    "name": "migration",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "health",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST auth/register",
+    "ok": true,
+    "detail": "400 All fields are required"
+  },
+  {
+    "name": "POST auth/register",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "POST auth/register",
+    "ok": true,
+    "detail": "409 Email already registered"
+  },
+  {
+    "name": "POST auth/register",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "POST auth/login",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST files/upload",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "GET files",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "uploaded file listed",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GET files/dec119bd-eab9-4fe8-81fe-1d657fa53941/download",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "download contents",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "DELETE files/dec119bd-eab9-4fe8-81fe-1d657fa53941",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "GET files",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "deleted file absent",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST sessions",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "GET sessions",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "GET sessions/6ec166f9-518d-4760-a6e7-3fb9dadb96b9",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST sessions/6ec166f9-518d-4760-a6e7-3fb9dadb96b9/end",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST meetings",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "POST meetings",
+    "ok": true,
+    "detail": "201 "
+  },
+  {
+    "name": "GET meetings",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST meetings/join",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "GET meetings/cbe00941-2c9e-423f-a9c3-82b49a730feb",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST meetings/cbe00941-2c9e-423f-a9c3-82b49a730feb/recording",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "POST meetings/cbe00941-2c9e-423f-a9c3-82b49a730feb/recording",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "signed out redirects",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "registration form",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "DOM login",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "UI /files",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "UI /remote/new",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "UI /meeting/new",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "meeting opens",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "guest login",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "guest joined",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mute disables audio",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "unmute restores audio",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "camera toggle off",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "camera toggle on",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "chat panel",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "chat message echoed",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "guest received message",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "whiteboard canvas",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "record button creates recording entry",
+    "ok": false,
+    "detail": true
+  },
+  {
+    "name": "leave returns dashboard",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "leave updates database",
+    "ok": false,
+    "detail": [
+      "active",
+      "active"
+    ]
+  },
+  {
+    "name": "protected room prompts for password",
+    "ok": false,
+    "detail": "/login"
+  },
+  {
+    "name": "meeting password prompt preserves login",
+    "ok": false,
+    "detail": ""
+  },
+  {
+    "name": "POST meetings/ce342194-c345-4429-9eff-9f4855f0e157/end",
+    "ok": true,
+    "detail": "200 "
+  },
+  {
+    "name": "meeting persisted ended",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "POST auth/logout",
+    "ok": true,
+    "detail": "200 "
+  }
+]

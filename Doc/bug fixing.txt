@@ -1,0 +1,294 @@
+REMOTECONNECT — PHASE 2: BUG FIXING, SECURITY AUDIT & RELEASE VALIDATION
+
+Act as a Principal Software Engineer, Senior QA Automation Engineer, Application Security Auditor, and Release Manager.
+
+The project already has a QA report:
+
+QA_SECURITY_AUDIT_REPORT.md
+
+Your first task is to read this report completely and inspect the actual source code and test evidence.
+
+Do not assume the report is completely accurate without verifying its findings.
+
+OBJECTIVE
+
+Move RemoteConnect from its current NO-GO release state toward a verified, stable, secure release.
+
+This is a remediation and validation task, not merely another code review.
+
+PHASE 1 — VERIFY EXISTING FINDINGS
+
+Investigate all five reported defects:
+
+UI-01: Monitors toolbar click.
+UI-02: Clipboard toolbar click.
+UI-03: Files toolbar click.
+UI-04: Quality toolbar click.
+REL-01: Shared API request budget interruption.
+
+Inspect the relevant source files, callbacks, services, backend routes, Socket.IO events, and component state.
+
+Determine whether each issue is reproducible.
+
+Do not dismiss a finding without evidence.
+
+PHASE 2 — FIX THE REMOTE TOOLBAR
+
+Inspect:
+
+frontend/src/components/Remote/Toolbar.jsx
+
+For every toolbar action:
+
+Verify the click handler.
+Verify the correct callback is connected.
+Verify state changes.
+Verify the correct UI opens.
+Verify the action is available only when supported.
+Verify keyboard accessibility.
+Verify loading and disabled states.
+Verify error handling.
+
+Fix Monitors, Clipboard, Files and Quality.
+
+Important: Do not create fake functionality just to make tests pass.
+
+If an underlying capability is not implemented, clearly indicate that the feature is unavailable rather than pretending it works.
+
+For actual remote functionality, validate the host and client integration, not just React component callbacks.
+
+PHASE 3 — INVESTIGATE API RATE LIMITING
+
+Inspect:
+
+backend/src/server.js
+
+Investigate:
+
+Shared rate-limit configuration.
+Rate-limit key generation.
+Authenticated versus unauthenticated traffic.
+Client polling intervals.
+Duplicate requests.
+Recording library refreshes.
+Meeting tools requests.
+Breakout room requests.
+Dashboard refresh behavior.
+Retry and backoff behavior.
+HTTP 429 handling.
+
+Determine whether legitimate multi-user traffic can exhaust the request budget.
+
+Implement an appropriate solution without simply increasing the production quota.
+
+Preserve protection against abuse.
+
+Test:
+
+Multiple synthetic users.
+Repeated dashboard refreshes.
+Simultaneous meeting operations.
+Normal rate-limit behavior.
+Correct 429 responses.
+Retry-after behavior where supported.
+
+Never perform uncontrolled load testing.
+
+PHASE 4 — REAL REMOTE DESKTOP VALIDATION
+
+This is a critical requirement.
+
+Inspect the complete remote desktop architecture.
+
+Validate:
+
+Host initialization.
+Client connection.
+Session authorization.
+Screen capture.
+Screen frame transport.
+Frame rendering.
+Mouse event delivery.
+Keyboard event delivery.
+Clipboard synchronization.
+Multiple monitor selection.
+Quality settings.
+Connection termination.
+Resource cleanup.
+Reconnection.
+Unauthorized control prevention.
+
+Use two authorized local test endpoints or isolated virtual machines if available.
+
+Use synthetic test accounts and disposable test data.
+
+Do not claim physical remote desktop functionality is working based on mocked media, simulated events, or successful Socket.IO signaling.
+
+If real device validation is unavailable, clearly mark it NOT TESTED.
+
+PHASE 5 — COMPLETE SECURITY AUDIT
+
+Perform a defensive audit of the actual implementation.
+
+Prioritize:
+
+Authentication and session security.
+Authorization and organization isolation.
+Remote desktop access controls.
+JWT and refresh-token security.
+File upload and download authorization.
+File sharing and expiring links.
+Socket.IO authentication and room isolation.
+SSRF and remote destination validation.
+SQL injection and input validation.
+XSS and CSRF.
+CORS and security headers.
+Secret management.
+TLS and certificate verification.
+Dependency vulnerabilities.
+Rate limiting and resource exhaustion.
+Audit logging and sensitive-data exposure.
+
+Use safe local test cases.
+
+Never target unauthorized infrastructure.
+
+For each finding, distinguish:
+
+Confirmed vulnerability.
+Potential vulnerability.
+Security control verified.
+Not tested.
+
+Do not claim security certification.
+
+PHASE 6 — AUTHORIZATION MATRIX
+
+Create a role-based test matrix.
+
+Test all relevant combinations of:
+
+Unauthenticated visitor.
+Regular member.
+Viewer.
+Manager.
+Organization administrator.
+Meeting host.
+Meeting participant.
+File owner.
+Shared-file recipient.
+
+Verify permissions for:
+
+Viewing.
+Creating.
+Editing.
+Deleting.
+Downloading.
+Sharing.
+Restoring.
+Managing meetings.
+Managing participants.
+Remote desktop access.
+Remote keyboard and mouse control.
+
+Test cross-user and cross-organization isolation using synthetic accounts.
+
+PHASE 7 — AUTOMATED REGRESSION TESTING
+
+Add regression tests for every confirmed defect.
+
+Test:
+
+Frontend components.
+Backend APIs.
+Socket.IO events.
+Authorization middleware.
+File operations.
+Meeting operations.
+Remote connection lifecycle.
+
+Run existing tests without deleting or weakening them.
+
+Never make tests pass by removing assertions or mocking away the behavior being tested.
+
+PHASE 8 — PERFORMANCE AND STABILITY
+
+Perform controlled tests for:
+
+Multiple concurrent users.
+Multiple simultaneous sessions.
+Connection interruptions.
+Reconnection.
+Memory growth.
+CPU usage.
+Database connection cleanup.
+Socket cleanup.
+Large file handling.
+Long-running sessions.
+
+Measure actual results and record test conditions.
+
+Do not invent performance benchmarks.
+
+PHASE 9 — RELEASE GATE
+
+Use these release requirements:
+
+No unresolved critical security findings.
+No unresolved high-severity security findings.
+No unresolved critical or high functional defects.
+All core toolbar controls work or are explicitly unavailable.
+Remote desktop operation has genuine device-level evidence.
+Authentication and authorization tests pass.
+Multi-user workflow passes with normal production configuration.
+No unexplained test failures.
+Windows installation is tested before claiming Windows release readiness.
+Known limitations are documented.
+
+If evidence is missing, keep the release status NO-GO.
+
+PHASE 10 — DOCUMENTATION
+
+Preserve the original report.
+
+Generate:
+
+QA_PHASE2_REMEDIATION_REPORT.md
+SECURITY_AUDIT_REPORT.md
+REMOTE_DESKTOP_VALIDATION_REPORT.md
+REGRESSION_TEST_REPORT.md
+RELEASE_READINESS_REPORT.md
+
+Include:
+
+Findings.
+Evidence.
+Files changed.
+Root causes.
+Fixes.
+Test commands.
+Test results.
+Remaining risks.
+Untested areas.
+Release blockers.
+
+Update the original QA_SECURITY_AUDIT_REPORT.md only if explicitly preserving its original findings and history.
+
+FINAL INSTRUCTIONS
+
+Work systematically.
+
+Inspect first, reproduce second, fix third, test fourth, document last.
+
+Do not fabricate results.
+
+Do not claim simulated behavior is real-device validation.
+
+Do not expose secrets.
+
+Do not silently change security policies.
+
+Do not modify production configuration merely to make local tests pass.
+
+The ultimate objective is to produce a genuinely functional, secure, reliable RemoteConnect application with evidence supporting every release-readiness claim.
