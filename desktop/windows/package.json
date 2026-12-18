@@ -1,0 +1,36 @@
+{
+  "name": "remoteconnect-windows",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RemoteConnect Windows meeting client",
+  "author": "RemoteConnect",
+  "main": "main.cjs",
+  "scripts": {
+    "renderer": "node renderer.cjs",
+    "build": "npm run renderer && electron-builder --win nsis --x64 --publish never",
+    "pack": "npm run renderer && electron-builder --win --dir --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "^41.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.remoteconnect.meetings",
+    "productName": "RemoteConnect Meetings",
+    "files": [
+      "main.cjs",
+      "renderer/**/*"
+    ],
+    "asar": true,
+    "win": {
+      "target": "nsis",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "RemoteConnect-Meetings-${version}-x64-Setup.exe"
+    }
+  }
+}

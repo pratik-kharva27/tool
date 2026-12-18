@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS room_modes (
+ meeting_id CHAR(36) PRIMARY KEY,
+ parent_id CHAR(36),
+ webinar BOOLEAN NOT NULL DEFAULT FALSE,
+ invited JSON,
+ FOREIGN KEY(meeting_id) REFERENCES meetings(id) ON DELETE CASCADE,
+ FOREIGN KEY(parent_id) REFERENCES meetings(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

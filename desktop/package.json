@@ -1,0 +1,69 @@
+{
+  "name": "remoteconnect-desktop",
+  "version": "1.0.0",
+  "description": "RemoteConnect Desktop - All-in-one remote control and meeting platform",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "cross-env NODE_ENV=development electron .",
+    "build": "electron-builder",
+    "build:win": "electron-builder --win",
+    "build:mac": "electron-builder --mac",
+    "build:linux": "electron-builder --linux",
+    "pack": "electron-builder --dir"
+  },
+  "build": {
+    "appId": "com.remoteconnect.desktop",
+    "productName": "RemoteConnect",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": ["nsis", "portable"],
+      "icon": "assets/icon.ico",
+      "requestedExecutionLevel": "requireAdministrator"
+    },
+    "mac": {
+      "target": ["dmg", "zip"],
+      "icon": "assets/icon.icns",
+      "category": "public.app-category.utilities",
+      "entitlements": "entitlements.mac.plist",
+      "hardenedRuntime": true
+    },
+    "linux": {
+      "target": ["AppImage", "deb", "rpm"],
+      "icon": "assets/icon.png",
+      "category": "Network"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "installerIcon": "assets/icon.ico",
+      "uninstallerIcon": "assets/icon.ico",
+      "installerHeaderIcon": "assets/icon.ico"
+    },
+    "publish": {
+      "provider": "generic",
+      "url": "https://updates.remoteconnect.app"
+    }
+  },
+  "dependencies": {
+    "electron-updater": "^6.1.0",
+    "electron-store": "^8.1.0",
+    "node-global-key-listener": "^0.3.0",
+    "screenshot-desktop": "^1.15.0",
+    "robotjs": "^0.6.0",
+    "socket.io-client": "^4.7.0",
+    "simple-peer": "^9.11.1",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.0"
+  }
+}
